@@ -42,6 +42,8 @@ export const createApplication = (input: {
     method: "POST",
     body: JSON.stringify(input),
   });
+export const deleteApplication = (id: string) =>
+  requestJSON<void>(`/api/v1/applications/${id}`, { method: "DELETE" });
 export const listInstitutions = () =>
   getJSON<CollectionEnvelope<Institution>>("/api/v1/institutions");
 export const listProgrammes = (institutionId?: string) =>

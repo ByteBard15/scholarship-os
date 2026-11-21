@@ -1,12 +1,17 @@
 import { DeleteResearchTaskButton } from "../components/DeleteResearchTaskButton";
+import { CopyReferenceButton } from "../components/CopyReferenceButton";
 import { ScholarshipDeadlines } from "../components/ScholarshipDeadlines";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { FormEvent, useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import {
   createResearchTask,
+  copyResearchTasks,
+  cascadeDeleteResearch,
   exportResearchTasks,
   importResearchTasks,
+  previewResearchDeletion,
+  type ResearchDeletionPreview,
   workflowKeys,
 } from "../features/workflow/api";
 import {
@@ -96,6 +101,12 @@ export function ResearchPage() {
   const [newContexts, setNewContexts] = useState([
     { question: "", answer: "" },
   ]);
+  const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  const [bulkDeleteOpen, setBulkDeleteOpen] = useState(false);
+  const [bulkDeleteConfirmation, setBulkDeleteConfirmation] = useState("");
+  const [deletionPreviews, setDeletionPreviews] = useState<
+    Record<string, ResearchDeletionPreview>
+  >({});
   const create = useMutation({
     mutationFn: (queue: boolean) =>
       createResearchTask(
@@ -168,6 +179,57 @@ export function ResearchPage() {
         error instanceof Error ? error.message : "Import failed",
       );
     },
+  });
+  const selectedTasks =
+    tasks.data?.data.filter((task) => selectedIds.includes(task.id)) ?? [];
+  const visibleIds = tasks.data?.data.map((task) => task.id) ?? [];
+  const allVisibleSelected =
+    visibleIds.length > 0 && visibleIds.every((id) => selectedIds.includes(id));
+  useEffect(() => {
+    const available = new Set(visibleIds);
+    setSelectedIds((current) => current.filter((id) => available.has(id)));
+  }, [tasks.data]);
+  const copySelected = useMutation({
+    mutationFn: () => copyResearchTasks(userId, selectedTasks),
+    onSuccess: () => {
+      setSelectedIds([]);
+      void client.invalidateQueries({ queryKey: workflowKeys.all });
+    },
+  });
+  const loadDeletionPreviews = useMutation({
+    mutationFn: async () => {
+      const entries = await Promise.all(
+        selectedIds.map(
+          async (id) => [id, (await previewResearchDeletion(id)).data] as const,
+        ),
+      );
+      return Object.fromEntries(entries);
+    },
+    onSuccess: setDeletionPreviews,
+  });
+  const deleteSelected = useMutation({
+    mutationFn: async () => {
+      const roots = selectedIds.filter(
+        (id) =>
+          !selectedIds.some(
+            (otherId) =>
+              otherId !== id &&
+              deletionPreviews[otherId]?.tasks.some((task) => task.id === id),
+          ),
+      );
+      for (const id of roots) {
+        await cascadeDeleteResearch(id, deletionPreviews[id].confirmationToken);
+      }
+    },
+    onSuccess: () => {
+      setSelectedIds([]);
+      setBulkDeleteOpen(false);
+      setBulkDeleteConfirmation("");
+      setDeletionPreviews({});
+      void client.invalidateQueries({ queryKey: workflowKeys.all });
+    },
+    onError: () => loadDeletionPreviews.mutate(),
+    onSettled: () => client.invalidateQueries({ queryKey: workflowKeys.all }),
   });
   const exportTasks = useMutation({ mutationFn: downloadExport });
   async function downloadExport() {
@@ -553,30 +615,189 @@ export function ResearchPage() {
           No research tasks match these filters.
         </p>
       )}
+      {visibleIds.length > 0 && (
+        <div className="mt-4 flex flex-wrap items-center gap-3 rounded border bg-slate-50 p-3 text-sm">
+          <label className="flex items-center gap-2">
+            <input
+              type="checkbox"
+              checked={allVisibleSelected}
+              onChange={(event) =>
+                setSelectedIds(event.target.checked ? visibleIds : [])
+              }
+            />
+            Select all visible
+          </label>
+          <span className="text-slate-600">{selectedIds.length} selected</span>
+          <RequestButton
+            type="button"
+            className="rounded border px-3 py-1 disabled:opacity-50"
+            pending={copySelected.isPending}
+            disabled={selectedIds.length === 0 || copySelected.isPending}
+            onClick={() => copySelected.mutate()}
+          >
+            Copy selected tasks
+          </RequestButton>
+          <button
+            type="button"
+            className="rounded border border-red-200 px-3 py-1 text-red-700 disabled:opacity-50"
+            disabled={selectedIds.length === 0}
+            onClick={() => {
+              setBulkDeleteConfirmation("");
+              setDeletionPreviews({});
+              deleteSelected.reset();
+              loadDeletionPreviews.reset();
+              setBulkDeleteOpen(true);
+              loadDeletionPreviews.mutate();
+            }}
+          >
+            Delete selected
+          </button>
+          {copySelected.isError && (
+            <span role="alert" className="text-red-700">
+              {copySelected.error.message}
+            </span>
+          )}
+        </div>
+      )}
       <div className="mt-4 grid gap-3">
         {tasks.data?.data.map((task) => (
           <article key={task.id} className="rounded-lg border bg-white p-4">
-            <Link
-              to={`/research/${task.id}?${searchParams.toString()}`}
-              className="block"
-            >
-              <div className="flex justify-between">
-                <span className="font-medium">{task.title}</span>
-                <span className="text-xs uppercase text-indigo-700">
-                  {task.status.replaceAll("_", " ")}
-                </span>
-              </div>
-              <p className="mt-2 text-sm text-slate-600">
-                {task.taskType.replaceAll("_", " ")} ·{" "}
-                {task.priority ?? "normal"} · Created{" "}
-                {new Date(task.createdAt).toLocaleDateString()}
-              </p>
-            </Link>
+            <div className="flex items-start gap-3">
+              <input
+                type="checkbox"
+                className="mt-1"
+                aria-label={`Select ${task.title}`}
+                checked={selectedIds.includes(task.id)}
+                onChange={(event) =>
+                  setSelectedIds((current) =>
+                    event.target.checked
+                      ? [...current, task.id]
+                      : current.filter((id) => id !== task.id),
+                  )
+                }
+              />
+              <Link
+                to={`/research/${task.id}?${searchParams.toString()}`}
+                className="min-w-0 flex-1"
+              >
+                <div className="flex justify-between gap-4">
+                  <span className="font-medium">{task.title}</span>
+                  <span className="text-xs uppercase text-indigo-700">
+                    {task.status.replaceAll("_", " ")}
+                  </span>
+                </div>
+                <p className="mt-2 text-sm text-slate-600">
+                  {task.taskType.replaceAll("_", " ")} ·{" "}
+                  {task.priority ?? "normal"} · Created{" "}
+                  {new Date(task.createdAt).toLocaleDateString()}
+                </p>
+              </Link>
+            </div>
             <ScholarshipDeadlines task={task} />
-            <DeleteResearchTaskButton id={task.id} />
+            <div className="mt-2 flex flex-wrap items-center gap-2">
+              <CopyReferenceButton id={task.id} />
+              <DeleteResearchTaskButton id={task.id} />
+            </div>
           </article>
         ))}
       </div>
+      <Dialog
+        open={bulkDeleteOpen}
+        title={`Permanently delete ${selectedIds.length} research task(s)`}
+        busy={loadDeletionPreviews.isPending || deleteSelected.isPending}
+        onClose={() => setBulkDeleteOpen(false)}
+      >
+        <div className="space-y-4 p-5">
+          <p>
+            This permanently deletes the selected research trees and linked
+            Scholarship OS proposals and applications. University websites are
+            unaffected.
+          </p>
+          {loadDeletionPreviews.isPending && (
+            <p role="status">Loading deletion previews…</p>
+          )}
+          {loadDeletionPreviews.isError && (
+            <p role="alert" className="text-red-700">
+              {loadDeletionPreviews.error.message}
+            </p>
+          )}
+          {Object.keys(deletionPreviews).length > 0 && (
+            <div className="grid gap-2 text-sm">
+              <p>
+                Research tasks affected:{" "}
+                {
+                  new Set(
+                    Object.values(deletionPreviews).flatMap((value) =>
+                      value.tasks.map((item) => item.id),
+                    ),
+                  ).size
+                }
+              </p>
+              <p>
+                Proposals affected:{" "}
+                {
+                  new Set(
+                    Object.values(deletionPreviews).flatMap((value) =>
+                      value.proposals.map((item) => item.id),
+                    ),
+                  ).size
+                }
+              </p>
+              <p>
+                Applications affected:{" "}
+                {
+                  new Set(
+                    Object.values(deletionPreviews).flatMap((value) =>
+                      value.applications.map((item) => item.id),
+                    ),
+                  ).size
+                }
+              </p>
+              {Object.values(deletionPreviews)
+                .flatMap((value) => value.blockers)
+                .map((blocker, index) => (
+                  <p key={index} role="alert" className="text-red-700">
+                    {blocker}
+                  </p>
+                ))}
+            </div>
+          )}
+          <label className="block">
+            Type DELETE to confirm
+            <input
+              className="mt-1 block rounded border p-2"
+              value={bulkDeleteConfirmation}
+              onChange={(event) =>
+                setBulkDeleteConfirmation(event.target.value)
+              }
+              disabled={deleteSelected.isPending}
+              autoComplete="off"
+            />
+          </label>
+          <RequestButton
+            className="rounded bg-red-700 px-4 py-2 text-white disabled:opacity-50"
+            pending={deleteSelected.isPending}
+            disabled={
+              bulkDeleteConfirmation !== "DELETE" ||
+              loadDeletionPreviews.isPending ||
+              loadDeletionPreviews.isError ||
+              Object.keys(deletionPreviews).length !== selectedIds.length ||
+              Object.values(deletionPreviews).some(
+                (value) => value.blockers.length > 0,
+              ) ||
+              deleteSelected.isPending
+            }
+            onClick={() => deleteSelected.mutate()}
+          >
+            Permanently delete selected
+          </RequestButton>
+          {deleteSelected.isError && (
+            <p role="alert" className="text-red-700">
+              {deleteSelected.error.message}
+            </p>
+          )}
+        </div>
+      </Dialog>
       <nav
         aria-label="Research task pagination"
         className="mt-5 flex flex-wrap items-center justify-between gap-3 text-sm"

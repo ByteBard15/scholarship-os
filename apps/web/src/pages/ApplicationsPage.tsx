@@ -1,10 +1,13 @@
 import { RequestButton } from "../components/RequestButton";
+import { CopyReferenceButton } from "../components/CopyReferenceButton";
+import { Dialog } from "../components/Dialog";
 import { useMutation, useQueryClient } from "@tanstack/react-query";
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import {
   applicationKeys,
   createApplication,
+  deleteApplication,
 } from "../features/application/api";
 import {
   useApplications,
@@ -38,6 +41,9 @@ export function ApplicationsPage() {
   const [programme, setProgramme] = useState("");
   const [scholarship, setScholarship] = useState("");
   const [intakeYear, setIntakeYear] = useState("");
+  const [selectedIds, setSelectedIds] = useState<string[]>([]);
+  const [deleteOpen, setDeleteOpen] = useState(false);
+  const [deleteConfirmation, setDeleteConfirmation] = useState("");
   const programmes = useProgrammes(institution || undefined);
   const client = useQueryClient();
   const create = useMutation({
@@ -56,6 +62,25 @@ export function ApplicationsPage() {
       void client.invalidateQueries({ queryKey: applicationKeys.all });
     },
   });
+  const bulkDelete = useMutation({
+    mutationFn: async () => {
+      for (const id of selectedIds) await deleteApplication(id);
+    },
+    onSuccess: () => {
+      setSelectedIds([]);
+      setDeleteOpen(false);
+      setDeleteConfirmation("");
+    },
+    onSettled: () =>
+      client.invalidateQueries({ queryKey: applicationKeys.all }),
+  });
+  const visibleIds = applications.data?.data.map((item) => item.id) ?? [];
+  const allVisibleSelected =
+    visibleIds.length > 0 && visibleIds.every((id) => selectedIds.includes(id));
+  useEffect(() => {
+    const available = new Set(visibleIds);
+    setSelectedIds((current) => current.filter((id) => available.has(id)));
+  }, [applications.data]);
   function submit(event: FormEvent) {
     event.preventDefault();
     create.mutate();
@@ -179,6 +204,33 @@ export function ApplicationsPage() {
           onChange={(e) => setYear(e.target.value)}
         />
       </div>
+      {visibleIds.length > 0 && (
+        <div className="mt-4 flex flex-wrap items-center gap-3 rounded border bg-slate-50 p-3 text-sm">
+          <label className="flex items-center gap-2">
+            <input
+              type="checkbox"
+              checked={allVisibleSelected}
+              onChange={(event) =>
+                setSelectedIds(event.target.checked ? visibleIds : [])
+              }
+            />
+            Select all visible
+          </label>
+          <span className="text-slate-600">{selectedIds.length} selected</span>
+          <button
+            type="button"
+            className="rounded border border-red-200 px-3 py-1 text-red-700 disabled:opacity-50"
+            disabled={selectedIds.length === 0}
+            onClick={() => {
+              bulkDelete.reset();
+              setDeleteConfirmation("");
+              setDeleteOpen(true);
+            }}
+          >
+            Delete selected
+          </button>
+        </div>
+      )}
       {applications.isPending ? (
         <p className="mt-6">Loading applications…</p>
       ) : applications.isError ? (
@@ -186,30 +238,86 @@ export function ApplicationsPage() {
       ) : (
         <div className="mt-6 grid gap-3">
           {applications.data.data.map((v) => (
-            <Link
+            <article
               key={v.id}
-              to={`/applications/${v.id}`}
               className="rounded-lg border bg-white p-4 shadow-sm"
             >
-              <div className="flex justify-between gap-4">
-                <span className="font-medium">{v.name}</span>
-                <span className="text-xs uppercase text-indigo-700">
-                  {v.status}
-                </span>
+              <div className="flex items-start gap-3">
+                <input
+                  type="checkbox"
+                  className="mt-1"
+                  aria-label={`Select ${v.name}`}
+                  checked={selectedIds.includes(v.id)}
+                  onChange={(event) =>
+                    setSelectedIds((current) =>
+                      event.target.checked
+                        ? [...current, v.id]
+                        : current.filter((id) => id !== v.id),
+                    )
+                  }
+                />
+                <Link to={`/applications/${v.id}`} className="min-w-0 flex-1">
+                  <div className="flex justify-between gap-4">
+                    <span className="font-medium">{v.name}</span>
+                    <span className="text-xs uppercase text-indigo-700">
+                      {v.status}
+                    </span>
+                  </div>
+                  <p className="mt-2 text-sm text-slate-600">
+                    {v.institution?.name ?? "Institution not set"} ·{" "}
+                    {v.country ?? "Country unknown"} ·{" "}
+                    {v.intakeYear ?? v.intake ?? "Intake unknown"}
+                  </p>
+                  <p className="mt-2 text-xs text-slate-500">
+                    Research: {v.researchStatus} · Updated{" "}
+                    {new Date(v.updatedAt).toLocaleDateString()}
+                  </p>
+                </Link>
               </div>
-              <p className="mt-2 text-sm text-slate-600">
-                {v.institution?.name ?? "Institution not set"} ·{" "}
-                {v.country ?? "Country unknown"} ·{" "}
-                {v.intakeYear ?? v.intake ?? "Intake unknown"}
-              </p>
-              <p className="mt-2 text-xs text-slate-500">
-                Research: {v.researchStatus} · Updated{" "}
-                {new Date(v.updatedAt).toLocaleDateString()}
-              </p>
-            </Link>
+              <div className="mt-3 flex justify-end">
+                <CopyReferenceButton id={v.id} />
+              </div>
+            </article>
           ))}
         </div>
       )}
+      <Dialog
+        open={deleteOpen}
+        title={`Delete ${selectedIds.length} application(s)`}
+        busy={bulkDelete.isPending}
+        onClose={() => setDeleteOpen(false)}
+      >
+        <div className="space-y-4 p-5">
+          <p>
+            This removes the selected Scholarship OS applications and their
+            application-owned records. It does not withdraw applications from
+            university websites.
+          </p>
+          <label className="block">
+            Type DELETE to confirm
+            <input
+              className="mt-1 block rounded border p-2"
+              value={deleteConfirmation}
+              onChange={(event) => setDeleteConfirmation(event.target.value)}
+              disabled={bulkDelete.isPending}
+              autoComplete="off"
+            />
+          </label>
+          <RequestButton
+            className="rounded bg-red-700 px-4 py-2 text-white disabled:opacity-50"
+            pending={bulkDelete.isPending}
+            disabled={deleteConfirmation !== "DELETE" || bulkDelete.isPending}
+            onClick={() => bulkDelete.mutate()}
+          >
+            Delete selected applications
+          </RequestButton>
+          {bulkDelete.isError && (
+            <p role="alert" className="text-red-700">
+              {bulkDelete.error.message}
+            </p>
+          )}
+        </div>
+      </Dialog>
     </section>
   );
 }

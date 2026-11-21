@@ -68,12 +68,45 @@ export const importResearchTasks = (input: {
     links?: Array<{ label?: string; url: string; linkType?: string }>;
     researchContextIds?: string[];
     researchContexts?: Array<{ question: string; answer: string }>;
+    researchConfig?: unknown;
   }>;
 }) =>
   requestJSON<Collection<ResearchTask>>("/api/v1/research-tasks/import", {
     method: "POST",
     body: JSON.stringify(input),
   });
+export const copyResearchTasks = async (
+  userId: string,
+  tasks: ResearchTask[],
+) => {
+  const definitions = await Promise.all(
+    tasks.map(async (task) => {
+      const [links, contexts] = await Promise.all([
+        listTaskLinks(task.id),
+        listTaskContexts(task.id),
+      ]);
+      return {
+        userId,
+        title: `Copy of ${task.title}`,
+        description: task.description,
+        instructions: task.instructions,
+        taskType: task.taskType,
+        priority: task.priority,
+        dueAt: task.dueAt ?? undefined,
+        profileId: task.profileId,
+        links: links.data.map(({ label, url, linkType }) => ({
+          label,
+          url,
+          linkType,
+        })),
+        researchContextIds: contexts.data.map((context) => context.id),
+        researchContexts: [],
+        researchConfig: task.researchConfig,
+      };
+    }),
+  );
+  return importResearchTasks({ userId, queue: false, tasks: definitions });
+};
 export const exportResearchTasks = (query = "") =>
   getJSON<Envelope<ResearchTaskExport>>(
     `/api/v1/research-tasks/export${query}`,
