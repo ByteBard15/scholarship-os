@@ -1,6 +1,6 @@
 # Local assisted-application browser
 
-This first milestone opens a dedicated, visible Chrome profile and lets the coding agent inspect the same tab you use. It does not connect to the main Chrome profile, store passwords in Scholarship OS, fill forms, send messages, pay fees or submit applications. No database migration or deployed backend is required.
+This opens a dedicated, visible Chrome profile and lets the coding agent inspect the same tab you use. Chrome runs as a detached local process and the automation bridge attaches over a loopback-only debugging port. Restarting the bridge therefore does not close Chrome or discard open tabs. It does not connect to the main Chrome profile, store passwords in Scholarship OS, send messages, pay fees or submit applications.
 
 ## Run
 
@@ -13,6 +13,8 @@ node tools/browser/start.mjs
 
 Leave that process running. It starts the official pinned Playwright MCP server on `127.0.0.1:8931` and a persistent inspection bridge on `127.0.0.1:8932`. Both are local-machine interfaces; do not expose them through Render, a public tunnel, reverse proxy or firewall forwarding. Other local processes can reach the MCP server, so use this only in your trusted workstation session. The inspection bridge additionally requires a private local token.
 
+The launcher starts or reuses a separately detached Chrome instance on the loopback-only CDP endpoint `127.0.0.1:9223`. If the launcher or MCP bridge stops, run `node tools/browser/start.mjs` again; it reconnects to the existing browser. Check both layers with `node tools/browser/status.mjs`.
+
 In another terminal, or through the agent's shell tool:
 
 ```sh
@@ -24,7 +26,7 @@ node tools/browser/inspect.mjs list
 
 The browser launches on the first navigation. Enter your eID/password and any verification codes directly in the window. Tell the agent when login is finished; do not run snapshots while entering secrets. A persistent MCP connection retains the tab between short-lived inspection commands. If login is incomplete or a portal error appears, hand control back to the applicant rather than assuming authentication succeeded.
 
-If Chrome is installed in a nonstandard location, set `SCHOLARSHIP_BROWSER_EXECUTABLE` to its executable path before starting. Never point this tool at your everyday browser's user-data directory. Close the tool's window or stop the startup process with Ctrl+C to end the session. Restart the process to reconnect later; cookies may persist but the university can expire sessions.
+If Chrome is installed in a nonstandard location, set `SCHOLARSHIP_BROWSER_EXECUTABLE` to its executable path before starting. Never point this tool at your everyday browser's user-data directory. Closing the dedicated Chrome window ends the browser. Stopping the startup process with Ctrl+C ends only the automation bridge; restarting it reconnects to Chrome. Cookies persist in the isolated local profile, though university portals can still expire server-side sessions.
 
 ## Private local data
 

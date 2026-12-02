@@ -1,0 +1,33 @@
+- generic [active]:
+  - generic [ref=e5]:
+    - img "Applicant Portal" [ref=e9]
+    - generic [ref=e12]:
+      - list [ref=e13]:
+        - listitem [ref=e14]: • If you have registered before, use your username and password.
+        - listitem [ref=e15]: "• If this is your first time, click on \"Sign Up\" to register yourself:"
+      - paragraph [ref=e16]: "- Use a valid email address"
+      - paragraph [ref=e17]: "- Enter your country code with your mobile number."
+      - list [ref=e18]:
+        - listitem [ref=e19]: • Reset your password by clicking on "Forgot Your Password?"
+      - paragraph [ref=e20]
+    - generic [ref=e25]:
+      - textbox [ref=e38]:
+        - /placeholder: Username
+      - textbox [ref=e51]:
+        - /placeholder: Password
+      - button "Log In" [ref=e53] [cursor=pointer]
+    - button "Submit Support Case" [ref=e56] [cursor=pointer]
+    - paragraph [ref=e60]:
+      - link "Forgot Your Password?" [ref=e61] [cursor=pointer]:
+        - /url: ForgotPassword
+    - paragraph [ref=e65]:
+      - link "Sign Up" [ref=e66] [cursor=pointer]:
+        - /url: SelfRegister
+    - generic [ref=e68]:
+      - generic:
+        - list
+  - generic [ref=e69]: Login
+  - iframe [ref=e72]:
+    - generic [ref=f1e6]:
+      - text: protected by
+      - strong [ref=f1e7]: reCAPTCHA

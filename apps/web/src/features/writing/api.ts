@@ -50,6 +50,9 @@ export const createWritingSample = (request: CreateWritingSample) =>
     body: JSON.stringify(request),
   });
 
+export const getWritingSample = (id: string) =>
+  getJSON<Envelope<WritingSample>>(`/api/v1/writing-samples/${id}`);
+
 export const deleteWritingSample = (id: string) =>
   requestJSON<void>(`/api/v1/writing-samples/${id}`, { method: "DELETE" });
 

@@ -1,0 +1,110 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e2]:
+    - link "Skip to content" [ref=f10e3] [cursor=pointer]:
+      - /url: "#maincontent"
+    - navigation [ref=f10e4]:
+      - generic [ref=f10e5]:
+        - link "Ellucian University" [ref=f10e7] [cursor=pointer]:
+          - /url: https://hbkuqa.elluciancrmrecruit.com/Apply/
+        - text: 
+        - generic [ref=f10e8]:
+          - list [ref=f10e9]:
+            - listitem [ref=f10e10]:
+              - link "My Account" [ref=f10e11] [cursor=pointer]:
+                - /url: /Apply/
+            - listitem [ref=f10e12]:
+              - link "Apply Online" [ref=f10e13] [cursor=pointer]:
+                - /url: /Apply//Application/ApplicationList
+          - menubar [ref=f10e15]:
+            - listitem [ref=f10e16]:
+              - button "My profile menu Emmanuel" [ref=f10e17] [cursor=pointer]:
+                - generic [ref=f10e18]: My profile menu
+                - generic [ref=f10e20]: Emmanuel
+  - generic [ref=f10e21]:
+    - text: 
+    - generic [ref=f10e22]:
+      - heading "Fall 2027 - Master of Data Analytics in Health Management" [level=1] [ref=f10e23]
+      - list [ref=f10e24]:
+        - listitem [ref=f10e25]:
+          - link "Review" [ref=f10e26]:
+            - /url: "#tab-form"
+        - listitem [ref=f10e27]:
+          - link "Supplemental Items & Documents" [ref=f10e28] [cursor=pointer]:
+            - /url: "#tab-supplemental"
+      - generic [ref=f10e32]:
+        - generic [ref=f10e33]:
+          - generic [ref=f10e34]: Application Number 512580f678156b6e
+          - generic [ref=f10e35]:
+            - generic [ref=f10e36]:
+              - text: 
+              - link "Print application" [ref=f10e37] [cursor=pointer]:
+                - /url: /Apply/Application/Print?applicationId=dd33d378-1ee9-f111-8a76-0ab23b521a25
+                - text: Print
+            - link "Withdraw this application" [ref=f10e39] [cursor=pointer]:
+              - /url: /Apply/Application/Withdraw?applicationId=dd33d378-1ee9-f111-8a76-0ab23b521a25
+              - text: Withdraw
+        - generic [ref=f10e42]:
+          - generic [ref=f10e43]:
+            - list [ref=f10e44]:
+              - generic [ref=f10e45]: Plans
+              - button "Personal" [ref=f10e46] [cursor=pointer]
+              - button "Demographics" [ref=f10e47] [cursor=pointer]
+              - button "Academics" [ref=f10e48] [cursor=pointer]
+              - button "Work Experience" [ref=f10e49] [cursor=pointer]
+              - button "Additional Information" [ref=f10e50] [cursor=pointer]
+              - button "Writing & Signature" [ref=f10e51] [cursor=pointer]
+            - generic [ref=f10e52]:
+              - generic [ref=f10e53]: Please enter your information in each of the following sections. Fields with a red asterisk (*) are required and must be completed before you can submit your application. Additional questions may become required based on your answers to a previous question.
+              - generic [ref=f10e54]:
+                - heading "Academic Plans" [level=2] [ref=f10e55]
+                - generic [ref=f10e57]:
+                  - generic [ref=f10e58]: Applicant Type.*
+                  - combobox "Applicant Type.*" [ref=f10e59]:
+                    - option
+                    - option "GCC National"
+                    - option "International" [selected]
+                    - option "National"
+                    - option "Qatar Resident"
+                - generic [ref=f10e61]:
+                  - generic [ref=f10e62]: Academic Program*
+                  - combobox "Academic Program*" [ref=f10e63]:
+                    - option
+                    - option "Juris Doctor in Law"
+                    - option "MA in Comparative Education"
+                    - option "Master of Arts in Applied Islamic Ethics"
+                    - option "Master of Arts in Contemporary Islamic Studies"
+                    - option "Master of Arts in Digital Humanities & Societies"
+                    - option "Master of Arts in Intercultural Communication"
+                    - option "Master of Arts in Islam and Global Affairs"
+                    - option "Master of Arts in Translation for the Creative Industries"
+                    - option "Master of Arts in Women, Society & Development"
+                    - option "Master of Clinical Counselling Psychology"
+                    - option "Master of Data Analytics in Health Management" [selected]
+                    - option "Master of Global Health Policy"
+                    - option "Master of Information Systems in Health Management"
+                    - option "Master of Laws in International Economic and Business Law"
+                    - option "Master of Laws in International Law and Foreign Affairs"
+                    - option "Master of Public Policy(MPP)"
+                    - option "Master of Science in Biological & Biomedical Sciences"
+                    - option "Master of Science in Biopsychology and Neuroscience"
+                    - option "Master of Science in Cybersecurity"
+                    - option "Master of Science in Data Science and Engineering"
+                    - option "Master of Science in Economics"
+                    - option "Master of Science in Exercise Science"
+                    - option "Master of Science in Genomics & Precision Medicine"
+                    - option "Master of Science in Integrated Circuits and Systems Design"
+                    - option "Master of Science in Is. Art, Architecture & Urbanism"
+                    - option "Master of Science in Islamic Finance"
+                    - option "Master of Science in Logistics and Supply Chain Management"
+                    - option "Master of Science in Sport and Entertainment Management"
+                    - option "Master of Science in Sustainable Energy"
+                    - option "Master of Science in Sustainable Environment"
+                    - option "Master of Social Policy and Program Evaluation (MSPPE)"
+                - generic [ref=f10e65]:
+                  - generic [ref=f10e66]: Entry Term*
+                  - combobox "Entry Term*" [ref=f10e67]:
+                    - option
+                    - option "Fall 2027" [selected]
+          - generic [ref=f10e68]:
+            - button "Save Application" [ref=f10e69] [cursor=pointer]
+            - button "Save & Continue" [ref=f10e70] [cursor=pointer]

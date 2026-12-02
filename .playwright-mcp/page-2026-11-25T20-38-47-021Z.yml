@@ -1,0 +1,203 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - heading "We use cookies" [level=1] [ref=e5]
+    - generic [ref=e7]:
+      - paragraph [ref=e8]: We use cookies and other tracking technologies to improve your browsing experience on our website, to show you personalized content and targeted ads, to analyze our website traffic, and to understand where our visitors are coming from. By browsing our website, you consent to our use of cookies and other tracking technologies.
+      - paragraph [ref=e9]:
+        - text: You can consult more information, how to configure them and possible risks in our
+        - link "Cookies Policy" [ref=e10] [cursor=pointer]:
+          - /url: /politica-de-cookies
+    - generic [ref=e11]:
+      - button "I agree" [ref=e12] [cursor=pointer]
+      - button "Change my preferences" [ref=e13] [cursor=pointer]
+  - generic [ref=e14]:
+    - generic:
+      - link "Close" [ref=e15] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e20]:
+        - generic: Search
+        - textbox "Search" [ref=e24]
+        - button "Buscar " [ref=e25] [cursor=pointer]
+    - generic [ref=e26]:
+      - banner [ref=e27]:
+        - generic [ref=e28]:
+          - heading [level=1] [ref=e30]:
+            - heading [level=1] [ref=e32]:
+              - link "Go to Master Erasmus Mundus in Mechatronic Engineering" [ref=e34] [cursor=pointer]:
+                - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic
+          - generic:
+            - text: 
+            - button [ref=e36] [cursor=pointer]
+            - text:              
+      - generic [ref=e40] [cursor=pointer]: 
+    - heading "Master Erasmus Mundus in Mechatronic Engineering" [level=2] [ref=e47]
+    - navigation [ref=e48]:
+      - navigation "Breadcrumb" [ref=e55]:
+        - list [ref=e56]:
+          - listitem [ref=e57]:
+            - link "Master Erasmus Mundus in Mechatronic Engineering" [ref=e58] [cursor=pointer]:
+              - /url: /en/web/m%C3%A1ster-erasmus-mundus-mechatronic
+          - listitem [ref=e60]:
+            - text: 
+            - link "Prospective students" [ref=e61] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students
+          - listitem [ref=e63]:
+            - text: 
+            - link "Application" [ref=e64] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/application
+          - listitem [ref=e66]:
+            - text: 
+            - generic [ref=e67]: Information
+    - generic [ref=e71]:
+      - generic [ref=e73]:
+        - generic "Site Pages" [ref=e79]:
+          - heading [level=3] [ref=e80]:
+            - link "Prospective students" [ref=e81] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students
+          - list [ref=e82]:
+            - listitem [ref=e83]:
+              - link " Information" [ref=e84] [cursor=pointer]:
+                - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/information
+            - listitem [ref=e85]:
+              - link " Application" [ref=e86] [cursor=pointer]:
+                - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/application
+              - list [ref=e87]:
+                - listitem [ref=e88]:
+                  - link " Information" [ref=e89] [cursor=pointer]:
+                    - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/application/information1
+                - listitem [ref=e90]:
+                  - link " Deadlines" [ref=e91] [cursor=pointer]:
+                    - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/application/deadlines
+            - listitem [ref=e92]:
+              - link " Admission criteria" [ref=e93] [cursor=pointer]:
+                - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/admission-criteria
+            - listitem [ref=e94]:
+              - link " Tuition fees" [ref=e95] [cursor=pointer]:
+                - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/tuition-fees
+            - listitem [ref=e96]:
+              - link " Scholarships" [ref=e97] [cursor=pointer]:
+                - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/scholarships
+            - listitem [ref=e98]:
+              - link " Success stories" [ref=e99] [cursor=pointer]:
+                - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/success-stories
+        - generic "Site Pages" [ref=e105]:
+          - heading "Fast links" [level=3] [ref=e106]
+          - list [ref=e108]:
+            - listitem [ref=e109]:
+              - link " Universidad de Oviedo" [ref=e110] [cursor=pointer]:
+                - /url: https://www.uniovi.es
+            - listitem [ref=e111]:
+              - link " University of Applied Sciencies" [ref=e112] [cursor=pointer]:
+                - /url: http://www.hs-karlsruhe.de/home.html
+            - listitem [ref=e113]:
+              - link " Sup Micro Tech" [ref=e114] [cursor=pointer]:
+                - /url: https://www.ens2m.fr/
+            - listitem [ref=e115]:
+              - link " Nile University" [ref=e116] [cursor=pointer]:
+                - /url: https://nu.edu.eg/
+      - generic [ref=e126]:
+        - heading "Application" [level=3] [ref=e129]
+        - generic [ref=e132]:
+          - paragraph [ref=e133]
+          - paragraph [ref=e134]: The JMD EU4M Consortium has adopted a single admission procedure, which will be administered and managed online.
+          - paragraph [ref=e135]: "The application process for the JMD EU4M consists of 2 steps:"
+          - list [ref=e136]:
+            - listitem [ref=e137]: First, applicants will have to fill out and electronically submit the application form within the deadline via the Application System below. Applicants must register before they can start the process.
+            - listitem [ref=e138]: Afterwards, only the selected candidates will have to send in hard copies all required attachments by post, post stamped before the assigned deadline.
+          - paragraph [ref=e139]:
+            - text: Applicants are asked to fill out the application form on-line, attach all supporting documents in digital form and submit the form.
+            - emphasis [ref=e140]: The policies by which the EACEA collects, manages and uses the personal data in the context of managing mobility projects can be found
+            - link [ref=e141] [cursor=pointer]:
+              - /url: https://eacea.ec.europa.eu/sites/eacea-site/files/privacy_statement_emt.pdf
+              - text: 
+              - emphasis [ref=e142]: here
+            - emphasis [ref=e143]: .
+          - list [ref=e144]:
+            - listitem [ref=e145]:
+              - text: 
+              - link "Register" [ref=e146] [cursor=pointer]:
+                - /url: https://emjmdeu4m.em.uniovi.es/fmi/webd/EMJM_EU4M_1?lgcnt&guest=1&homeurl=/emjm_eu4m_1.html
+              - text: to use the application
+            - listitem [ref=e147]:
+              - text: 
+              - link "Login" [ref=e148] [cursor=pointer]:
+                - /url: https://emjmdeu4m.em.uniovi.es/
+          - paragraph [ref=e149]: Please note that the admission process is always started the year previous to the commencement of studies. Selection Process and Final Decision will be done the same year of the commencement of studies.
+          - paragraph [ref=e150]: Also note that the itinerary chosen within the EU4M Programme MUST include a study period in two different Programme Countries different from your RESIDENCE country (Sweden, France, Germany or Spain) for at least one semester each.
+          - paragraph [ref=e151]:
+            - text: Please find further information about the mobility scheme in our
+            - link "F.A.Q. section" [ref=e152] [cursor=pointer]:
+              - /url: /support
+            - text: .
+    - generic [ref=e155]:
+      - generic [ref=e156]:
+        - text: Highlights
+        - list [ref=e157]:
+          - listitem [ref=e158]:
+            - link "Admission criteria" [ref=e159] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/prospective-students/admission-criteria
+          - listitem [ref=e160]:
+            - link "Guidelines" [ref=e161] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/scholars/guidelines
+          - listitem [ref=e162]:
+            - link "Consortium at glance" [ref=e163] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/consortium-at-glance
+      - generic [ref=e164]:
+        - text: Resources
+        - list [ref=e165]:
+          - listitem [ref=e166]:
+            - link "F.A.Q." [ref=e167] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/faq
+          - listitem [ref=e168]:
+            - link "Testimonials" [ref=e169] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/testimonials
+          - listitem [ref=e170]:
+            - link "Claims" [ref=e171] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/claims
+      - generic [ref=e172]:
+        - text: Web
+        - list [ref=e173]:
+          - listitem [ref=e174]:
+            - link "Contact" [ref=e175] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/contact
+          - listitem [ref=e176]:
+            - link "Legal Notice" [ref=e177] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/legal-notice
+          - listitem [ref=e178]:
+            - link "Accesibility" [ref=e179] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/accesibility
+          - listitem [ref=e180]:
+            - link "Cookies Policy" [ref=e181] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/cookies-policy
+          - listitem [ref=e182]:
+            - link "Site map" [ref=e183] [cursor=pointer]:
+              - /url: https://portalesweb.uniovi.es/en/web/m%C3%A1ster-erasmus-mundus-mechatronic/site-map
+    - contentinfo [ref=e184]:
+      - generic [ref=e186]:
+        - list [ref=e188]:
+          - listitem
+          - listitem [ref=e189]:
+            - link [ref=e190] [cursor=pointer]:
+              - /url: https://www.instagram.com/eu4m_master/?hl=en
+              - generic [ref=e191]:
+                - text: 
+                - generic: instagram
+          - listitem [ref=e192]:
+            - link [ref=e193] [cursor=pointer]:
+              - /url: https://www.facebook.com/eu4m.world/
+              - generic [ref=e194]:
+                - text: 
+                - generic: facebook
+          - listitem [ref=e195]:
+            - link [ref=e196] [cursor=pointer]:
+              - /url: https://twitter.com/JMD_EU4M
+              - generic [ref=e197]:
+                - text: 
+                - generic: twitter
+          - listitem [ref=e198]:
+            - link [ref=e199] [cursor=pointer]:
+              - /url: https://www.youtube.com/@eu4mmaster995
+              - generic [ref=e200]:
+                - text: 
+                - generic: youtube
+        - generic [ref=e201]: © University of Oviedo

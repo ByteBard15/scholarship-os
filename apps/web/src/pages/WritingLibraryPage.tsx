@@ -2,8 +2,7 @@ import { WritingEditDialog } from "../components/WritingEditDialog";
 import { RequestButton } from "../components/RequestButton";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { useEffect, useState } from "react";
-import { useSearchParams } from "react-router-dom";
-import { CollapsibleText } from "../components/CollapsibleText";
+import { Link, useSearchParams } from "react-router-dom";
 import {
   createWritingSample,
   deleteWritingSample,
@@ -212,7 +211,11 @@ export function WritingLibraryPage() {
           <article className="rounded-lg border bg-white p-5" key={sample.id}>
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
-                <h3 className="font-medium">{sample.title}</h3>
+                <h3 className="font-medium">
+                  <Link className="text-indigo-700 hover:underline" to={`/writing/${sample.id}`} state={{ librarySearch: params.toString() }}>
+                    {sample.title}
+                  </Link>
+                </h3>
                 <p className="mt-1 text-xs uppercase text-slate-500">
                   {sample.documentType.replaceAll("_", " ")} · {sample.origin} ·{" "}
                   {sample.status}
@@ -252,12 +255,9 @@ export function WritingLibraryPage() {
                 </span>
               ))}
             </div>
-            <CollapsibleText
-              className="mt-4 whitespace-pre-wrap text-sm text-slate-700"
-              lines={5}
-            >
-              {sample.content}
-            </CollapsibleText>
+            <Link className="mt-4 inline-block text-sm font-medium text-indigo-700 hover:underline" to={`/writing/${sample.id}`} state={{ librarySearch: params.toString() }}>
+              Read full writing →
+            </Link>
             {sample.sourceSampleIds?.length ? (
               <p className="mt-3 text-xs text-slate-500">
                 Derived from {sample.sourceSampleIds.length} source sample(s)

@@ -14,6 +14,7 @@ import { ResearchPage } from "../pages/ResearchPage";
 import { LoginPage } from "../pages/LoginPage";
 import { ProtectedRoute } from "../components/ProtectedRoute";
 import { WritingLibraryPage } from "../pages/WritingLibraryPage";
+import { WritingDetailPage } from "../pages/WritingDetailPage";
 import { RouteErrorPage } from "../components/RouteErrorPage";
 export const router = createBrowserRouter([
   { path: "/login", element: <LoginPage />, errorElement: <RouteErrorPage /> },
@@ -35,6 +36,7 @@ export const router = createBrowserRouter([
           { path: "/research", element: <ResearchPage /> },
           { path: "/research/:id", element: <ResearchDetailPage /> },
           { path: "/writing", element: <WritingLibraryPage /> },
+          { path: "/writing/:id", element: <WritingDetailPage /> },
           {
             path: "/information-requests",
             element: <InformationRequestsPage />,

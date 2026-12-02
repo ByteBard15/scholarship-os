@@ -1,0 +1,340 @@
+- generic [active] [ref=e1]:
+  - button "Skip to main content" [ref=e2] [cursor=pointer]
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - generic [ref=e7]:
+        - generic [ref=e10]:
+          - link "Hamad Bin Khalifa University, Qatar" [ref=e11] [cursor=pointer]:
+            - /url: https://www.hbku.edu.qa/en
+            - img "Lottie animation" [ref=e13]
+          - link "Logo of College of Health and Life Sciences Admissions ,HBKU" [ref=e58] [cursor=pointer]:
+            - /url: /en/chls
+            - img "HBKU" [ref=e59]
+        - generic [ref=e61]:
+          - generic [ref=e62]:   
+          - generic [ref=e64]:
+            - link [ref=e65] [cursor=pointer]:
+              - /url: https://hbkuqa.elluciancrmrecruit.com/Apply
+              - img "Lottie animation" [ref=e67]
+              - text: Apply Now
+            - button "User" [ref=e88] [cursor=pointer]
+            - button "Toggle navigation" [ref=e89] [cursor=pointer]: 
+    - main [ref=e90]:
+      - article [ref=e94]:
+        - generic [ref=e95]:
+          - generic [ref=e97]:
+            - figure [ref=e98]:
+              - img "CHLS Admission Requirements" [ref=e99]
+            - generic:
+              - generic:
+                - generic:
+                  - heading "College of Health and Life Sciences Admissions" [level=1]
+                  - link "Apply Now" [ref=e100] [cursor=pointer]:
+                    - /url: https://hbkuqa.elluciancrmrecruit.com/Apply
+                  - link "Discover Our Programs" [ref=e101] [cursor=pointer]:
+                    - /url: /en/programs?entity=33238
+          - main [ref=e102]:
+            - navigation "breadcrumb" [ref=e103]:
+              - list [ref=e105]:
+                - listitem [ref=e106]:
+                  - link "Home" [ref=e107] [cursor=pointer]:
+                    - /url: /en
+                - listitem [ref=e108]:
+                  - text: 
+                  - link "College of Health and Life Sciences" [ref=e109] [cursor=pointer]:
+                    - /url: /en/chls
+                - listitem [ref=e110]:  Admissions
+            - generic [ref=e112]:
+              - heading "Overview" [level=2] [ref=e113]
+              - paragraph [ref=e114]: At Hamad Bin Khalifa University, our people are our greatest strength. When you enroll on an academic program at HBKU, you become part of a thriving community that is committed to excellence and innovation.
+            - generic [ref=e115]:
+              - tablist [ref=e117]:
+                - button "Previous" [disabled]:  Previous
+                - generic [ref=e119]:
+                  - tab "Admissions" [selected] [ref=e122] [cursor=pointer]
+                  - tab "Important Dates" [ref=e125] [cursor=pointer]
+                  - tab [ref=e128] [cursor=pointer]: Programs and Requirements
+                  - tab [ref=e131] [cursor=pointer]: Admissions Requirements
+                  - tab [ref=e134] [cursor=pointer]: Contact Us
+                - button "Next" [ref=e135] [cursor=pointer]:  Next
+              - generic [ref=e136]:
+                - tabpanel "Admissions" [ref=e137]:
+                  - generic [ref=e139]:
+                    - heading "Admissions Process" [level=2] [ref=e140]
+                    - paragraph [ref=e141]: "Here’s an Overview of our Admissions Process:"
+                    - list [ref=e142]:
+                      - button " Previous" [disabled]
+                      - generic [ref=e144]:
+                        - listitem [ref=e147]:
+                          - generic [ref=e149]:
+                            - generic [ref=e150]:
+                              - generic [ref=e151]: "01"
+                              - heading "Create Account" [level=5] [ref=e152]
+                            - paragraph [ref=e153]: Click on “Apply Now” to create a user account. Once the account is created, log in using your credentials.
+                        - listitem [ref=e156]:
+                          - generic [ref=e158]:
+                            - generic [ref=e159]:
+                              - generic [ref=e160]: "02"
+                              - heading "Submit Application" [level=5] [ref=e161]
+                            - paragraph [ref=e162]: Start the application process by choosing your desired college and program. You can submit up to two applications per academic year.
+                        - listitem [ref=e165]:
+                          - generic [ref=e167]:
+                            - generic [ref=e168]:
+                              - generic [ref=e169]: "03"
+                              - heading [level=5] [ref=e170]: Upload Documents & References
+                            - paragraph [ref=e171]: After submitting your application, you will receive a confirmation email with instructions to log back into your account, submit supplementary documents, and provide contact details for your references.
+                        - listitem [ref=e174]:
+                          - generic [ref=e176]:
+                            - generic [ref=e177]:
+                              - generic [ref=e178]: "04"
+                              - heading [level=5] [ref=e179]: Application Review
+                            - paragraph [ref=e180]: In the preliminary application review, the HBKU admissions team checks the application for completion and eligibility before forwarding it to the relevant college for assessment.
+                        - listitem [ref=e183]:
+                          - generic [ref=e185]:
+                            - generic [ref=e186]:
+                              - generic [ref=e187]: "05"
+                              - heading [level=5] [ref=e188]: Receive Offer of Admissions
+                            - paragraph [ref=e189]: Applicants will be notified when the college makes a decision. Accepted applicants will receive an offer letter.
+                      - button " Next" [ref=e190] [cursor=pointer]
+                    - heading "Admissions Policies" [level=5] [ref=e191]
+                    - link "Graduate" [ref=e193] [cursor=pointer]:
+                      - /url: /sites/default/files/2025-03/graduate_admission_-cis.pdf
+                - tabpanel "Important Dates":
+                  - generic [ref=e195]:
+                    - heading "Important Dates" [level=2] [ref=e198]
+                    - list [ref=e199]:
+                      - listitem [ref=e200]:
+                        - heading "Online graduate admission application opens to the public" [level=5] [ref=e201]
+                        - generic [ref=e203]:
+                          - paragraph [ref=e204]: "01"
+                          - text: Oct 2026
+                      - listitem [ref=e205]:
+                        - heading "Admission application deadline for international graduate applicants" [level=5] [ref=e206]
+                        - generic [ref=e208]:
+                          - paragraph [ref=e209]: "01"
+                          - text: Feb 2027
+                      - listitem [ref=e210]:
+                        - heading "Admission application deadline for Qatari and resident applicants who wish to apply for funding" [level=5] [ref=e211]
+                        - generic [ref=e213]:
+                          - paragraph [ref=e214]: "15"
+                          - text: Mar 2027
+                - tabpanel "Programs and Requirements":
+                  - generic [ref=e216]:
+                    - heading "Programs and Requirements" [level=2] [ref=e219]
+                    - paragraph [ref=e220]: Applicants seeking admissions to the CHLS graduate programs at HBKU should have a strong academic record (minimum 3.0 GPA out of 4) from a recognized university. Applicants to the Master of Science programs should have a bachelor’s degree, while applicants to the PhD programs should have a master’s degree.
+                    - paragraph [ref=e221]: Applicants to the MS or PhD programs in genomics and precision medicine or biological and biomedical sciences, biopsychology and neuroscience, should have a strong background in science and evidence of coursework in biological or medical sciences. Applicants seeking admissions to the MS in Exercise Science program should have a bachelor’s degree in exercise science or a related field (e.g. biological/ biomedical sciences).
+                    - paragraph [ref=e222]:
+                      - text: Applicants are required to submit a valid IELTS score of 6.5 or TOEFL score of 79 to demonstrate their proficiency in English. Further details about the language proficiency requirement and the process to seek exemption (if applicable) are available from
+                      - link "admissions.hbku.edu.qa" [ref=e223] [cursor=pointer]:
+                        - /url: /admissions
+                    - paragraph [ref=e224]: Applicants with prior research experience are preferred, particularly for the PhD programs.
+                - tabpanel "Admissions Requirements":
+                  - generic [ref=e225]:
+                    - generic [ref=e226]:
+                      - heading "Admissions Requirements" [level=2] [ref=e227]
+                      - generic [ref=e228]:
+                        - generic [ref=e229]:
+                          - heading [level=2] [ref=e230]:
+                            - button "Application " [expanded] [ref=e231] [cursor=pointer]
+                          - paragraph [ref=e234]:
+                            - text: A completed online application form
+                            - link "admissions.hbku.edu.qa" [ref=e235] [cursor=pointer]:
+                              - /url: https://www.hbku.edu.qa/en/admissions
+                        - heading [level=2] [ref=e237]:
+                          - button "Academic transcripts +" [expanded] [ref=e238] [cursor=pointer]
+                        - heading [level=2] [ref=e240]:
+                          - button "Standardized test results +" [expanded] [ref=e241] [cursor=pointer]
+                        - heading [level=2] [ref=e243]:
+                          - button "Letters of recommendation +" [expanded] [ref=e244] [cursor=pointer]
+                        - heading [level=2] [ref=e246]:
+                          - button "Personal statement of interest +" [expanded] [ref=e247] [cursor=pointer]
+                        - heading [level=2] [ref=e249]:
+                          - button "Resume/Curriculum Vitae +" [expanded] [ref=e250] [cursor=pointer]
+                        - heading [level=2] [ref=e252]:
+                          - button "Identification document +" [expanded] [ref=e253] [cursor=pointer]
+                        - heading [level=2] [ref=e255]:
+                          - button "Application fee +" [expanded] [ref=e256] [cursor=pointer]
+                        - heading [level=2] [ref=e258]:
+                          - button "Tuition and Student Funding +" [expanded] [ref=e259] [cursor=pointer]
+                        - heading [level=2] [ref=e261]:
+                          - button "Admissions inquiries +" [expanded] [ref=e262] [cursor=pointer]
+                        - heading [level=2] [ref=e264]:
+                          - button "General inquiries +" [expanded] [ref=e265] [cursor=pointer]
+                    - generic [ref=e268]:
+                      - heading "Notice" [level=3] [ref=e269]
+                      - list [ref=e270]:
+                        - listitem [ref=e271]: Please do not submit any additional application materials which are not on the list of required items. Any additional materials received will be automatically discarded.
+                        - listitem [ref=e272]: HBKU cannot return documents to the applicant once they are submitted.
+                        - listitem [ref=e273]: All documents submitted through the online application must be in PDF format. Any documents submitted in a different format will not be accepted.
+                - tabpanel "Contact Us":
+                  - generic [ref=e275]:
+                    - heading "Contact Us" [level=2] [ref=e276]
+                    - paragraph [ref=e277]: We understand that prospective and incoming students have a wide range of needs, and it can sometimes be difficult to find specific information. Whether you're looking for a tour of HBKU, financial aid, or registration for classes, connect with us to find the help you need.
+                    - table [ref=e281]:
+                      - rowgroup [ref=e282]:
+                        - row [ref=e283]:
+                          - columnheader "Entity Name" [ref=e284]
+                          - columnheader "Working Hours" [ref=e285]
+                          - columnheader "Phone Number" [ref=e286]
+                          - columnheader "Email Address" [ref=e287]
+                      - rowgroup [ref=e288]:
+                        - row [ref=e289]:
+                          - cell [ref=e290]:
+                            - link "College of Health and Life Sciences" [ref=e291] [cursor=pointer]:
+                              - /url: /chls
+                          - cell "7.30 am - 3.30 pm" [ref=e292]
+                          - cell [ref=e293]:
+                            - link "44546553" [ref=e294] [cursor=pointer]:
+                              - /url: tel:44546553
+                          - cell [ref=e295]:
+                            - link "admissions.chls@hbku.edu.qa" [ref=e296] [cursor=pointer]:
+                              - /url: mailto:admissions.chls@hbku.edu.qa
+              - generic [ref=e298]:
+                - heading "Fact and Figures" [level=2] [ref=e299]
+                - generic [ref=e300]:
+                  - generic [ref=e301]:
+                    - paragraph [ref=e302]:
+                      - subscript: +
+                    - text: Students
+                  - generic [ref=e303]:
+                    - paragraph [ref=e304]:
+                      - subscript: +
+                    - text: Faculty
+                  - generic [ref=e305]:
+                    - paragraph [ref=e306]:
+                      - subscript: +
+                    - text: Qatari Alumni
+                  - generic [ref=e307]:
+                    - paragraph [ref=e308]:
+                      - subscript: +
+                    - text: HBKU Alumni
+    - contentinfo [ref=e309]:
+      - generic [ref=e310]:
+        - generic [ref=e313]:
+          - img "THE Master Rankings" [ref=e316]
+          - list [ref=e318]:
+            - listitem [ref=e319]:
+              - generic [ref=e320]: Ranked
+              - generic [ref=e321]: "126"
+              - generic [ref=e322]: Globally
+            - listitem [ref=e323]:
+              - generic [ref=e324]: Among the top
+              - generic [ref=e325]: "150"
+              - generic [ref=e326]: 1st and only Arab university
+        - generic [ref=e327]:
+          - contentinfo [ref=e328]:
+            - generic [ref=e330]:
+              - link [ref=e332] [cursor=pointer]:
+                - /url: https://www.hbku.edu.qa/en
+                - img "HBKU logo" [ref=e333]
+              - generic [ref=e334]:
+                - heading "Follow us" [level=2] [ref=e335]
+                - navigation [ref=e336]:
+                  - link "Follow us on Linkedin" [ref=e337] [cursor=pointer]:
+                    - /url: https://www.linkedin.com/edu/hamad-bin-khalifa-university-189106
+                  - link "Follow us on Facebook" [ref=e339] [cursor=pointer]:
+                    - /url: http://facebook.com/HamadbinKhalifaUniversity
+                  - link "Follow us on X" [ref=e341] [cursor=pointer]:
+                    - /url: https://twitter.com/HBKU
+                  - link "Follow us on Instagram" [ref=e343] [cursor=pointer]:
+                    - /url: https://www.instagram.com/hbku
+                  - link "Follow us on Edx" [ref=e345] [cursor=pointer]:
+                    - /url: https://www.edx.org/school/hbkux
+              - generic [ref=e347]:
+                - heading "Subscribe to the official HBKU newsletter WAMDHA" [level=2] [ref=e348]
+                - generic [ref=e349]:
+                  - text: 
+                  - generic [ref=e352]:
+                    - textbox "Your Email Address" [ref=e354]
+                    - button "Form input" [ref=e355] [cursor=pointer]: Subscribe
+            - list [ref=e357]:
+              - listitem [ref=e358]:
+                - heading "Colleges and Schools" [level=2] [ref=e359]
+                - list [ref=e361]:
+                  - listitem [ref=e362]:
+                    - link "College of Islamic Studies" [ref=e363] [cursor=pointer]:
+                      - /url: /en/cis
+                  - listitem [ref=e364]:
+                    - link "College of Humanities and Social Sciences" [ref=e365] [cursor=pointer]:
+                      - /url: /en/chss
+                  - listitem [ref=e366]:
+                    - link "College of Science and Engineering" [ref=e367] [cursor=pointer]:
+                      - /url: /en/cse
+                  - listitem [ref=e368]:
+                    - link "College of Law" [ref=e369] [cursor=pointer]:
+                      - /url: /en/cl
+                  - listitem [ref=e370]:
+                    - link "College of Health and Life Sciences" [ref=e371] [cursor=pointer]:
+                      - /url: /en/chls
+                  - listitem [ref=e372]:
+                    - link "College of Public Policy" [ref=e373] [cursor=pointer]:
+                      - /url: /en/cpp
+                  - listitem [ref=e374]:
+                    - link "School of Economics and Management" [ref=e375] [cursor=pointer]:
+                      - /url: /en/sem
+                  - listitem [ref=e376]:
+                    - link "School of Education" [ref=e377] [cursor=pointer]:
+                      - /url: ""
+              - listitem [ref=e378]:
+                - heading "Research Institutes and Centers" [level=2] [ref=e379]
+                - list [ref=e381]:
+                  - listitem [ref=e382]:
+                    - link "Qatar Biomedical Research Institute (QBRI)" [ref=e383] [cursor=pointer]:
+                      - /url: /en/qbri
+                  - listitem [ref=e384]:
+                    - link "Qatar Computing Research Institute (QCRI)" [ref=e385] [cursor=pointer]:
+                      - /url: /en/qcri
+                  - listitem [ref=e386]:
+                    - link "Qatar Environment and Energy Research Institute (QEERI)" [ref=e387] [cursor=pointer]:
+                      - /url: /en/qeeri
+                  - listitem [ref=e388]:
+                    - link "Global Institute for Strategic Research (GISR)" [ref=e389] [cursor=pointer]:
+                      - /url: https://globalinstitute.org/
+                  - listitem [ref=e390]:
+                    - link "View More About Research Institutes and Centers" [ref=e391] [cursor=pointer]:
+                      - /url: /en/research-institutes-centers
+                      - text: View More
+              - listitem [ref=e392]:
+                - heading "Useful Links" [level=2] [ref=e393]
+                - list [ref=e395]:
+                  - listitem [ref=e396]:
+                    - link "About HBKU" [ref=e397] [cursor=pointer]:
+                      - /url: /en/about
+                  - listitem [ref=e398]:
+                    - link "University Policies" [ref=e399] [cursor=pointer]:
+                      - /url: https://www.hbku.edu.qa/en/office-institutional-effectiveness/policies-procedures
+                  - listitem [ref=e400]:
+                    - link "Academics" [ref=e401] [cursor=pointer]:
+                      - /url: /en/academics
+                  - listitem [ref=e402]:
+                    - link "Research" [ref=e403] [cursor=pointer]:
+                      - /url: https://research.hbku.edu.qa/
+                  - listitem [ref=e404]:
+                    - link "HBKU Press" [ref=e405] [cursor=pointer]:
+                      - /url: https://hbkupress.com/
+                  - listitem [ref=e406]:
+                    - link "Executive Education Center" [ref=e407] [cursor=pointer]:
+                      - /url: https://www.hbku.edu.qa/en/eec
+                  - listitem [ref=e408]:
+                    - link "Careers" [ref=e409] [cursor=pointer]:
+                      - /url: https://www.hbku.edu.qa/en/careers
+            - generic [ref=e411]:
+              - paragraph [ref=e413]: © 2026 All rights reserved to Hamad Bin Khalifa University.
+              - navigation [ref=e415]:
+                - list [ref=e416]:
+                  - listitem [ref=e417]:
+                    - button "Report an Issue" [ref=e418] [cursor=pointer]
+                  - listitem [ref=e419]:
+                    - button "Cookies Policy" [ref=e420] [cursor=pointer]
+                  - listitem [ref=e421]:
+                    - button "Privacy Policy" [ref=e422] [cursor=pointer]
+          - text: 
+  - alertdialog "Cookie compliance banner" [ref=e423]:
+    - generic [ref=e425]:
+      - document [ref=e426]:
+        - heading "We use cookies to ensure you have the best browsing experience." [level=2] [ref=e427]
+        - paragraph [ref=e428]: By continuing to browse the site you are agreeing to our use of cookies.
+        - button "More info" [ref=e429] [cursor=pointer]
+      - generic [ref=e430]:
+        - button "Accept" [ref=e431] [cursor=pointer]
+        - button "Decline" [ref=e432] [cursor=pointer]

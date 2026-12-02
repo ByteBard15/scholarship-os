@@ -1,0 +1,251 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - link "Skip to main content" [ref=e5] [cursor=pointer]:
+      - /url: "#main-content"
+    - banner [ref=e6]:
+      - generic [ref=e10]:
+        - link "MBZUAI Home" [ref=e12] [cursor=pointer]:
+          - /url: /
+        - button "Toggle Global Site Search" [ref=e69] [cursor=pointer]
+        - button "Open menu" [ref=e72] [cursor=pointer]
+      - list [ref=e81]:
+        - listitem [ref=e82]:
+          - link "Home" [ref=e83] [cursor=pointer]:
+            - /url: /
+        - listitem [ref=e84]:
+          - generic [ref=e85]: 
+        - listitem [ref=e86]: Admissions and aid
+      - heading "Admissions" [level=1] [ref=e90]
+    - main [ref=e91]:
+      - generic [ref=e92]:
+        - generic [ref=e95]:
+          - generic [ref=e97]:
+            - heading "Applying with us" [level=2] [ref=e98]
+            - paragraph [ref=e100]: At MBZUAI, we attract exceptional students from around the world who are committed to advancing artificial intelligence through research, innovation, and real-world impact.Applicants are evaluated on academic excellence, technical preparation, research potential, and alignment with their chosen program. Before applying, candidates should carefully review program-specific requirements, eligibility criteria, deadlines, and required application materials.
+          - img "Admissions" [ref=e105]
+        - generic [ref=e106]:
+          - heading "Find a program" [level=1] [ref=e109]
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - generic [ref=e113]: Study area
+              - combobox "Study area" [ref=e115] [cursor=pointer]: Select a study area
+            - generic [ref=e119]:
+              - generic [ref=e120]: Study level
+              - generic:
+                - combobox "Study level" [disabled]: Select a level
+            - button "Find a program" [disabled] [ref=e122]
+        - generic [ref=e127]:
+          - generic [ref=e128]:
+            - heading "Choose your admission pathway" [level=1] [ref=e129]
+            - paragraph [ref=e131]: Each pathway has its own eligibility criteria, application requirements, and key dates—select yours below to see the full details.
+          - generic [ref=e132]:
+            - link [ref=e134] [cursor=pointer]:
+              - /url: /admissions/undergraduate-admissions
+              - img "Undergraduate" [ref=e137]
+              - heading "Undergraduate admissions" [level=6] [ref=e138]
+            - link [ref=e140] [cursor=pointer]:
+              - /url: /admissions/graduate-masters-admissions
+              - img "Graduate Masters" [ref=e143]
+              - heading "Graduate master's admissions" [level=6] [ref=e144]
+            - generic [ref=e146]:
+              - img "Graduate PhD" [ref=e149]
+              - heading "Graduate PhD admissions" [level=6] [ref=e150]
+        - generic [ref=e152]:
+          - generic [ref=e153]:
+            - heading "Admission process and requirements" [level=1] [ref=e154]
+            - paragraph [ref=e156]: Ready to apply? Select the admissions pathway below to review program-specific requirements, deadlines, and other important application information for undergraduate or graduate candidates.
+          - generic [ref=e157]:
+            - link [ref=e159] [cursor=pointer]:
+              - /url: /academics/undergraduate-program
+              - img "Undergraduate Admissions" [ref=e162]
+              - heading "Undergraduate" [level=6] [ref=e163]
+              - paragraph [ref=e166]: Begin your AI journey with a rigorous, hands-on undergraduate education.
+            - link [ref=e168] [cursor=pointer]:
+              - /url: /academics/msc-programs
+              - img "Masters Admissions" [ref=e171]
+              - heading "Master's" [level=6] [ref=e172]
+              - paragraph [ref=e175]: Develop advanced AI expertise through specialized graduate study.
+            - link [ref=e177] [cursor=pointer]:
+              - /url: https://mbzuai.ac.ae/academics/phd-programs
+              - img "Phd Admissions" [ref=e180]
+              - heading "PhD" [level=6] [ref=e181]
+              - paragraph [ref=e184]: Pursue pioneering research and help shape the future of AI.
+            - link [ref=e186] [cursor=pointer]:
+              - /url: /academics/pathway-programs
+              - img "Pathways Admissions" [ref=e189]
+              - heading "Pathway programs" [level=6] [ref=e190]
+              - paragraph [ref=e193]: Participate in short-term AI research projects as early as your high school years.
+        - generic [ref=e195]:
+          - heading "Join our community" [level=2] [ref=e197]
+          - paragraph [ref=e200]: Admission to MBZUAI is highly competitive, with limited places available in each incoming cohort. Forty-three percent of our incoming graduate students for the 2026-2027 academic year have come from the world’s top computer science universities, reflecting the high caliber of talent attracted to MBZUAI.
+        - generic [ref=e204]:
+          - generic [ref=e205]:
+            - heading "0" [level=6] [ref=e207]
+            - paragraph [ref=e208]: Total students
+          - generic [ref=e209]:
+            - heading "0:1" [level=6] [ref=e211]
+            - paragraph [ref=e212]: Student-to-faculty ratio
+          - generic [ref=e213]:
+            - heading "0%" [level=6] [ref=e215]
+            - paragraph [ref=e216]: Total acceptance rate
+          - generic [ref=e217]:
+            - heading "0%" [level=6] [ref=e219]
+            - paragraph [ref=e220]: Ph.D. scholarships
+        - generic [ref=e222]:
+          - generic [ref=e223]:
+            - heading "Internships and fellowships" [level=1] [ref=e224]
+            - paragraph [ref=e226]: We offer high-achieving high school, undergraduate, master’s, and predoctoral students from around the world the opportunity to participate in short-term AI research projects alongside MBZUAI faculty.Hosted in Abu Dhabi, these internships, and fellowships provide hands-on research experience, direct access to leading AI experts, and immersion in MBZUAI’s rigorous, research-driven academic environment.
+          - generic [ref=e227]:
+            - link [ref=e229] [cursor=pointer]:
+              - /url: /academics/pathway-programs/ai-reach-advance-summer-research
+              - img "AIR - Reach" [ref=e232]
+              - heading "AIR – AI Reach" [level=6] [ref=e233]
+            - link [ref=e235] [cursor=pointer]:
+              - /url: https://mbzuai.ac.ae/academics/pathway-programs/mbzuai-global-research-internship-program
+              - img "MGRIP - Overview" [ref=e238]
+              - heading "MBZUAI Global Research Internship Program (MGRIP)" [level=6] [ref=e239]
+            - link [ref=e241] [cursor=pointer]:
+              - /url: https://mbzuai.ac.ae/academics/pathway-programs/aspire-phd-fellowship
+              - img "Aspire Ph.D. Fellowship Program" [ref=e244]
+              - heading "Aspire PhD Fellowship Program" [level=6] [ref=e245]
+        - img "page divider decorative image" [ref=e247]
+        - generic [ref=e258]:
+          - heading "Admissions FAQ" [level=2] [ref=e260]
+          - generic [ref=e261]:
+            - button "When does the 2027 fall semester start?" [ref=e263] [cursor=pointer]
+            - button "Who can I contact for more information about admissions?" [ref=e268] [cursor=pointer]
+            - button "Is there an age limit to apply?" [ref=e273] [cursor=pointer]
+            - button "Is there an application fee to apply?" [ref=e278] [cursor=pointer]
+            - button "What are the English language proficiency requirements?" [ref=e283] [cursor=pointer]
+            - button "Is there an English language waiver?" [ref=e288] [cursor=pointer]
+            - button "Can I apply without an IELTS/TOEFL score or Medium of Instruction Letter?" [ref=e293] [cursor=pointer]
+            - button "Are recommendation letters required?" [ref=e298] [cursor=pointer]
+            - button "My transcript is not in English. Do I have to translate it?" [ref=e303] [cursor=pointer]
+            - button "Is funding available at MBZUAI?" [ref=e308] [cursor=pointer]
+            - button "Does MBZUAI accept international students?" [ref=e313] [cursor=pointer]
+            - button "Can I apply for multiple programs at once?" [ref=e318] [cursor=pointer]
+            - button "When does the 2027 fall semester start for the undergraduate program?" [ref=e323] [cursor=pointer]
+            - button "Is there an application fee for applying to the undergraduate program?" [ref=e328] [cursor=pointer]
+            - button "Is there an application fee for applying to graduate programs?" [ref=e333] [cursor=pointer]
+            - button "Is there a minimum GPA requirement?" [ref=e338] [cursor=pointer]
+            - button "Are credit transfers allowed for students who have completed 1-2 years of undergraduate studies?" [ref=e343] [cursor=pointer]
+            - button "Is there a recommended resume template?" [ref=e348] [cursor=pointer]
+            - button "I am in my last year of senior high school study, but I have not received my graduation certificate yet. How can I apply?" [ref=e353] [cursor=pointer]
+            - button "Is there a format requirement if I want to submit a ‘Personal Statement’ video?" [ref=e358] [cursor=pointer]
+            - button "Do I need to convert my GPA to a 4.0 scale?" [ref=e363] [cursor=pointer]
+            - button "What makes an applicant stand out?" [ref=e368] [cursor=pointer]
+            - button "Do I need prior AI or programming experience?" [ref=e373] [cursor=pointer]
+            - button "How much is tuition for the undergraduate program?" [ref=e378] [cursor=pointer]
+            - button "Does MBZUAI provide a stipend for undergraduate students?" [ref=e383] [cursor=pointer]
+            - button "What is the interview process?" [ref=e388] [cursor=pointer]
+            - button "Can I update my application after submission?" [ref=e393] [cursor=pointer]
+            - button "Is a SAT or ACT required?" [ref=e398] [cursor=pointer]
+            - button "Can I apply if I am already studying at another university?" [ref=e403] [cursor=pointer]
+            - button "Can admitted students defer their offer?" [ref=e408] [cursor=pointer]
+            - button "When does the 2027 fall semester start for graduate programs?" [ref=e413] [cursor=pointer]
+            - button "Is there a minimum GPA requirement?" [ref=e418] [cursor=pointer]
+            - button "Can I update my application after submission?" [ref=e423] [cursor=pointer]
+            - button "How can I find the right supervisor for my research?" [ref=e428] [cursor=pointer]
+        - img "page divider decorative image" [ref=e433]
+        - generic [ref=e444]:
+          - heading "You might also be interested in" [level=1] [ref=e446]
+          - generic [ref=e447]:
+            - link [ref=e449] [cursor=pointer]:
+              - /url: /about-us/office-of-student-academic-affairs
+              - img "Office of Student and Postdoctoral Affairs" [ref=e452]
+              - heading "Office of Student and Postdoctoral Affairs" [level=6] [ref=e453]
+            - link [ref=e455] [cursor=pointer]:
+              - /url: /campus-community
+              - img "alumni volunteer" [ref=e458]
+              - heading "Campus and community" [level=6] [ref=e459]
+            - link [ref=e461] [cursor=pointer]:
+              - /url: /campus-community/housing-old
+              - img "MBZUAI - Housing" [ref=e464]
+              - heading "Housing" [level=6] [ref=e465]
+    - contentinfo [ref=e466]:
+      - generic [ref=e469]:
+        - generic [ref=e471]:
+          - generic [ref=e473]:
+            - button "Key sections" [ref=e475] [cursor=pointer]
+            - button "Quick links" [ref=e479] [cursor=pointer]
+            - button "Resources" [ref=e483] [cursor=pointer]
+            - button "Directories" [ref=e487] [cursor=pointer]
+          - generic [ref=e490]:
+            - link "Find us on Google Maps" [ref=e491] [cursor=pointer]:
+              - /url: https://www.google.com/maps/place/Mohamed+bin+Zayed+University+of+Artificial+Intelligence/@24.4326227,54.6184724,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5e48af75e21805:0x649441d6f389bc86!8m2!3d24.4326227!4d54.6184724!16s%2Fg%2F11fqskmr8h?entry=ttu&g_ep=EgoyMDI2MDUxMC4wIKXMDSoASAFQAw%3D%3D
+            - paragraph [ref=e494]: Mohamed bin Zayed University of Artificial Intelligence,Building 1B, Masdar City,Abu Dhabi, United Arab Emirates
+        - generic [ref=e496]:
+          - list [ref=e497]:
+            - listitem [ref=e498]:
+              - link "Privacy policy" [ref=e499] [cursor=pointer]:
+                - /url: /privacy-policy
+            - listitem [ref=e500]:
+              - link "Cookie policy" [ref=e501] [cursor=pointer]:
+                - /url: /cookie-policy
+            - listitem [ref=e502]:
+              - link "Accessibility statement" [ref=e503] [cursor=pointer]:
+                - /url: /accessibility-statement
+            - listitem [ref=e504]:
+              - link "Supplier registration" [ref=e505] [cursor=pointer]:
+                - /url: /supplier-registration
+            - listitem [ref=e506]:
+              - link "Our policies" [ref=e507] [cursor=pointer]:
+                - /url: /our-policies
+            - listitem [ref=e508]:
+              - link "Report a concern" [ref=e509] [cursor=pointer]:
+                - /url: /report-concern
+          - paragraph [ref=e510]: © Mohamed bin Zayed University of Artificial Intelligence
+          - list [ref=e511]:
+            - listitem [ref=e512]:
+              - link "Instagram" [ref=e513] [cursor=pointer]:
+                - /url: https://www.instagram.com/mbzuai
+            - listitem [ref=e516]:
+              - link "Threads" [ref=e517] [cursor=pointer]:
+                - /url: https://www.threads.com/@mbzuai
+            - listitem [ref=e520]:
+              - link "X (Twitter)" [ref=e521] [cursor=pointer]:
+                - /url: https://x.com/mbzuai
+            - listitem [ref=e524]:
+              - link "Facebook" [ref=e525] [cursor=pointer]:
+                - /url: https://www.facebook.com/MBZUAI
+            - listitem [ref=e528]:
+              - link "TikTok" [ref=e529] [cursor=pointer]:
+                - /url: https://www.tiktok.com/@mbzuai
+            - listitem [ref=e532]:
+              - link "LinkedIn" [ref=e533] [cursor=pointer]:
+                - /url: https://linkedin.com/company/mbzuai/
+            - listitem [ref=e536]:
+              - link "YouTube" [ref=e537] [cursor=pointer]:
+                - /url: https://www.youtube.com/channel/UCXo6AYqV9zHBGHj8612p-Hg
+  - dialog "Cookie consent dialog" [ref=e540]:
+    - generic [ref=e541]:
+      - button "Close" [ref=e544] [cursor=pointer]: ×
+      - generic [ref=e545]:
+        - generic [ref=e546]:
+          - generic [ref=e547]: This website uses cookies
+          - generic [ref=e548]:
+            - text: We use cookies to personalise content, ads and to analyse our traffic. We also share information about your use of our site with our advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+            - link "Privacy Policy, opens a new window" [ref=e549] [cursor=pointer]:
+              - /url: https://mbzuai.ac.ae/privacy-policy
+              - text: Privacy Policy
+          - generic [ref=e550]:
+            - generic [ref=e551]:
+              - generic [ref=e552] [cursor=pointer]:
+                - checkbox "Strictly necessary" [checked] [disabled]
+              - generic [ref=e553] [cursor=pointer]: Strictly necessary
+            - generic [ref=e555]:
+              - checkbox "Performance" [ref=e557] [cursor=pointer]
+              - generic [ref=e558] [cursor=pointer]: Performance
+            - generic [ref=e560]:
+              - checkbox "Targeting" [ref=e562] [cursor=pointer]
+              - generic [ref=e563] [cursor=pointer]: Targeting
+            - generic [ref=e565]:
+              - checkbox "Functionality" [ref=e567] [cursor=pointer]
+              - generic [ref=e568] [cursor=pointer]: Functionality
+            - generic [ref=e570]:
+              - checkbox "Unclassified" [ref=e572] [cursor=pointer]
+              - generic [ref=e573] [cursor=pointer]: Unclassified
+          - button "Show details" [ref=e575]
+        - generic [ref=e581]:
+          - button "Accept all" [ref=e582] [cursor=pointer]
+          - button "Decline all" [ref=e583] [cursor=pointer]

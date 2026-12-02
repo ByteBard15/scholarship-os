@@ -1,0 +1,248 @@
+- generic [active] [ref=e1]:
+  - paragraph [ref=e3]:
+    - text: This website uses cookies to ensure ease of use, enhance functionality, and for analytical purposes. Visit our
+    - link "Privacy Notice" [ref=e4] [cursor=pointer]:
+      - /url: https://www.kaust.edu.sa/en/privacy-notice/website-users
+    - text: for more information.
+    - button "Accept all cookies" [ref=e5] [cursor=pointer]
+    - button "Accept only essential cookies" [ref=e6] [cursor=pointer]
+  - link "skip to main content" [ref=e7] [cursor=pointer]:
+    - /url: "#skipNav"
+  - banner [ref=e8]:
+    - navigation [ref=e9]:
+      - generic [ref=e10]:
+        - link [ref=e11] [cursor=pointer]:
+          - /url: /
+          - img "KAUST" [ref=e12]
+        - button "Toggle navigation" [ref=e13] [cursor=pointer]
+        - generic [ref=e19] [cursor=pointer]
+    - generic:
+      - search:
+        - generic "Close search"
+        - heading "Search KAUST course directory" [level=4]
+        - generic:
+          - searchbox "Search field"
+          - button "Search"
+  - main [ref=e22]:
+    - heading "Discover Your Potential at KAUST" [level=1] [ref=e31]
+    - generic [ref=e35]:
+      - paragraph [ref=e38]: Join one of the world’s leading graduate research universities and become part of a global community tackling the world’s challenges.
+      - generic [ref=e39]:
+        - link "Apply Now" [ref=e41] [cursor=pointer]:
+          - /url: https://admissions.kaust.edu.sa/how-to-apply
+        - link "Join a Live Webinar" [ref=e43] [cursor=pointer]:
+          - /url: https://admissions.kaust.edu.sa/info-and-contact/events
+      - generic [ref=e45]:
+        - text: "Application dates and deadlines:"
+        - link "Admissions Timeline" [ref=e46] [cursor=pointer]:
+          - /url: /how-to-apply/admission-timelines
+    - generic [ref=e48]:
+      - paragraph [ref=e52]: Learn from world-class scientists in cutting-edge facilities. KAUST’s innovative, purpose-built environment is the ideal place to become a leader in your field.
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - generic [ref=e56]:
+            - strong [ref=e58]: 46%
+            - generic [ref=e59]: Students are International
+          - generic [ref=e61]:
+            - strong [ref=e63]: 120+
+            - generic [ref=e64]: Nationalities on Campus
+        - generic [ref=e65]:
+          - generic [ref=e67]:
+            - strong [ref=e69]: 37%
+            - generic [ref=e70]: Students are Female
+          - generic [ref=e72]:
+            - strong [ref=e74]: "1741"
+            - generic [ref=e75]: Students in Total
+        - paragraph [ref=e78]: "*Correct as at September 2024"
+    - generic [ref=e80]:
+      - heading "A World of Opportunity Awaits" [level=2] [ref=e85]
+      - generic [ref=e86]:
+        - generic [ref=e89]:
+          - img "Educational Excellence image" [ref=e91]
+          - heading [level=4] [ref=e92]:
+            - link "Educational Excellence" [ref=e93] [cursor=pointer]:
+              - /url: https://admissions.kaust.edu.sa/about-kaust/leading-faculty
+          - paragraph [ref=e94]: Learn from world-class researchers. Work alongside internationally recognized faculty using state-of-the-art laboratories and research facilities.
+          - link "Read More" [ref=e95] [cursor=pointer]:
+            - /url: https://admissions.kaust.edu.sa/about-kaust/leading-faculty
+        - generic [ref=e98]:
+          - img "Fully Funded image" [ref=e100]
+          - heading [level=4] [ref=e101]:
+            - link "Fully Funded" [ref=e102] [cursor=pointer]:
+              - /url: https://admissions.kaust.edu.sa/fees-funding
+          - paragraph [ref=e103]: Study without financial barriers. Over 90% of admitted students receive full tuition support, a monthly stipend, housing, medical coverage, and relocation assistance.
+          - link "Learn More" [ref=e104] [cursor=pointer]:
+            - /url: https://admissions.kaust.edu.sa/fees-funding
+        - generic [ref=e107]:
+          - img "Global Community image" [ref=e109]
+          - heading [level=4] [ref=e110]:
+            - link "Global Community" [ref=e111] [cursor=pointer]:
+              - /url: https://admissions.kaust.edu.sa/about-kaust/life-at-kaust
+          - paragraph [ref=e112]: Live and study alongside students and researchers from 100+ nationalities in a purpose-built community on the Red Sea coast - labs, housing, schools, and recreation in one place.
+          - link "Read More" [ref=e113] [cursor=pointer]:
+            - /url: https://admissions.kaust.edu.sa/about-kaust/life-at-kaust
+        - generic [ref=e116]:
+          - img "Career Outcomes image" [ref=e118]
+          - heading [level=4] [ref=e119]:
+            - link "Career Outcomes" [ref=e120] [cursor=pointer]:
+              - /url: https://alumni.kaust.edu.sa/
+          - paragraph [ref=e121]: Build a future with impact. Gain access to industry partnerships, entrepreneurial opportunities, and a global alumni network driving innovation worldwide.
+          - link "Read More" [ref=e122] [cursor=pointer]:
+            - /url: https://alumni.kaust.edu.sa/
+    - generic [ref=e123]:
+      - generic [ref=e125]:
+        - heading "A Community of Global Changemakers" [level=2] [ref=e128]
+        - generic [ref=e130]:
+          - text: Study alongside world-class faculty, collaborate with talented students from around the world, and tackle the scientific and technological challenges shaping our future.
+          - link "https://admissions.kaust.edu.sa/how-to-apply/admission-timelines":
+            - /url: /how-to-apply/admission-timelines
+      - generic [ref=e131]:
+        - generic [ref=e133]:
+          - strong [ref=e135]: "#1"
+          - generic [ref=e136]: Arab University (THE 2023–2025)
+        - generic [ref=e138]:
+          - strong [ref=e140]: 120+
+          - generic [ref=e141]: Nationalities on Campus
+        - generic [ref=e143]:
+          - strong [ref=e145]: 180+
+          - generic [ref=e146]: World-Class Faculty
+    - generic [ref=e148]:
+      - heading "Study Options" [level=2] [ref=e153]
+      - generic [ref=e154]:
+        - generic [ref=e157]:
+          - img "Master's Degree image" [ref=e159]
+          - heading [level=4] [ref=e160]:
+            - link "Master's Degree" [ref=e161] [cursor=pointer]:
+              - /url: https://admissions.kaust.edu.sa/study/master's-degree
+          - paragraph [ref=e162]: Graduates of our M.S. degree will be well-positioned to excel in the current job market or thrive in a Ph.D. degree.
+          - link "Find Out More" [ref=e163] [cursor=pointer]:
+            - /url: https://admissions.kaust.edu.sa/study/master's-degree
+        - generic [ref=e166]:
+          - img "Ph.D. Degree image" [ref=e168]
+          - heading [level=4] [ref=e169]:
+            - link "Ph.D. Degree" [ref=e170] [cursor=pointer]:
+              - /url: https://admissions.kaust.edu.sa/study/phd-degree
+          - paragraph [ref=e171]: A rigorous, research-intensive program that equips you for a career in research - in academia or industry.
+          - link "Find Out More" [ref=e172] [cursor=pointer]:
+            - /url: https://admissions.kaust.edu.sa/study/phd-degree
+        - generic [ref=e175]:
+          - img "Master’s / Ph.D. Pathway image" [ref=e177]
+          - heading [level=4] [ref=e178]:
+            - link "Master’s / Ph.D. Pathway" [ref=e179] [cursor=pointer]:
+              - /url: https://admissions.kaust.edu.sa/study/ms-phd-degree
+          - paragraph [ref=e180]: A pathway for those with a clear long-term direction, allowing you to gain admission to both M.S. and Ph.D. programs, with the opportunity to begin your PhD immediately after completing your M.S..
+          - link "Find Out More" [ref=e181] [cursor=pointer]:
+            - /url: https://admissions.kaust.edu.sa/study/ms-phd-degree
+      - generic [ref=e182]:
+        - generic [ref=e185]:
+          - img "Internships image" [ref=e187]
+          - heading [level=4] [ref=e188]:
+            - link "Internships" [ref=e189] [cursor=pointer]:
+              - /url: https://admissions.kaust.edu.sa/study/internships
+          - paragraph [ref=e190]: Gain direct experience in KAUST's research environment by participating in faculty-led projects available year-round.
+          - link "Find Out More" [ref=e191] [cursor=pointer]:
+            - /url: https://admissions.kaust.edu.sa/study/internships
+        - generic [ref=e194]:
+          - img "Short Courses image" [ref=e196]
+          - heading [level=4] [ref=e197]:
+            - link "Short Courses" [ref=e198] [cursor=pointer]:
+              - /url: https://academy.kaust.edu.sa/
+          - paragraph [ref=e199]: Courses in artificial intelligence, machine learning, and data science for undergraduate students and early career professionals.
+          - link "Find Out More" [ref=e200] [cursor=pointer]:
+            - /url: https://academy.kaust.edu.sa/
+    - generic [ref=e202]:
+      - img "Discover Graduate Studies at KAUST image" [ref=e204]
+      - generic [ref=e206]:
+        - heading "Discover Graduate Studies at KAUST" [level=2] [ref=e207]
+        - paragraph [ref=e208]: Attend an upcoming webinar to learn about our graduate programs, admissions process, scholarships, research opportunities, and student life. Meet KAUST representatives and get your questions answered live.
+        - link "See Upcoming Events & Reserve Your Spot" [ref=e209] [cursor=pointer]:
+          - /url: https://admissions.kaust.edu.sa/info-and-contact/events
+    - generic [ref=e213]:
+      - generic [ref=e215]:
+        - generic [ref=e217]:
+          - heading "Why KAUST?" [level=2] [ref=e218]
+          - paragraph [ref=e219]
+          - paragraph [ref=e220]: At KAUST, you'll join a global community of students, researchers and faculty working on some of the world's most urgent challenges, from water and food security to energy, health and artificial intelligence. With access to world-class faculty, advanced research facilities and full funding opportunities, you'll have the support to pursue ambitious ideas and make a real world impact.
+          - paragraph [ref=e221]: Home to researchers from more than 100 countries, KAUST offers an international and collaborative environment where discovery, innovation and entrepreneurship go hand in hand. As a leading research university, KAUST provides opportunities to work on research that matters locally and globally.
+          - paragraph [ref=e222]
+        - link "Find Out More" [ref=e223] [cursor=pointer]:
+          - /url: https://admissions.kaust.edu.sa/about-kaust
+      - img "2026-03-18_Students People and KAUST Campus-43" [ref=e226]
+    - generic [ref=e230]:
+      - img "Students in fountain" [ref=e233]
+      - generic [ref=e235]:
+        - generic [ref=e237]:
+          - heading "How to Apply" [level=2] [ref=e238]
+          - paragraph [ref=e239]: Ready to apply? Learn more about our admissions process, and begin your application.
+        - link "Apply Today" [ref=e240] [cursor=pointer]:
+          - /url: https://admissions.kaust.edu.sa/how-to-apply
+    - generic [ref=e241]:
+      - img "Experience KAUST image" [ref=e243]
+      - generic [ref=e245]:
+        - heading "Experience KAUST" [level=2] [ref=e246]
+        - paragraph [ref=e247]: Explore over 60 unique locations across the KAUST campus through our 360-degree virtual tour.
+        - link "Take a Virtual Tour" [ref=e248] [cursor=pointer]:
+          - /url: https://admissions.kaust.edu.sa/about-kaust/virtual-tour
+  - contentinfo [ref=e249]:
+    - generic [ref=e252]:
+      - generic [ref=e253]:
+        - img "KAUST logo footer" [ref=e254]
+        - generic [ref=e255]:
+          - generic [ref=e258]:
+            - strong [ref=e259]: Address
+            - generic [ref=e260]: King Abdullah University ofScience and Technology, Thuwal 23955-6900,Kingdom of Saudi Arabia
+          - navigation [ref=e263]:
+            - list [ref=e264]:
+              - listitem [ref=e265]:
+                - link "Study" [ref=e266] [cursor=pointer]:
+                  - /url: /study
+              - listitem [ref=e267]:
+                - link "How to Apply" [ref=e268] [cursor=pointer]:
+                  - /url: /how-to-apply
+          - navigation [ref=e271]:
+            - list [ref=e272]:
+              - listitem [ref=e273]:
+                - link "Apply" [ref=e274] [cursor=pointer]:
+                  - /url: /info-and-contact/apply
+              - listitem [ref=e275]:
+                - link "FAQs" [ref=e276] [cursor=pointer]:
+                  - /url: /info-and-contact/faqs
+              - listitem [ref=e277]:
+                - link "Partnerships" [ref=e278] [cursor=pointer]:
+                  - /url: /info-and-contact/partnerships
+              - listitem [ref=e279]:
+                - link "Contact" [ref=e280] [cursor=pointer]:
+                  - /url: /info-and-contact/contact
+      - generic [ref=e281]:
+        - figure "King Abdullah bin Abdulaziz Al Saud, 1924 - 2015" [ref=e284]:
+          - blockquote [ref=e285]:
+            - paragraph [ref=e286]:
+              - emphasis [ref=e287]: "\"KAUST shall be a beacon for peace, hope and reconciliation, and shall serve the people of the Kingdom and the world.\""
+        - generic [ref=e291]:
+          - heading "Stay Connected" [level=6] [ref=e292]
+          - generic [ref=e293]:
+            - link "Flickr" [ref=e294] [cursor=pointer]:
+              - /url: https://www.flickr.com/photos/kaust_photos/albums
+            - link "Weibo" [ref=e297] [cursor=pointer]:
+              - /url: https://weibo.com/u/7493863038
+            - link "Facebook" [ref=e300] [cursor=pointer]:
+              - /url: https://www.facebook.com/KAUSTOfficial
+            - link "Instagram" [ref=e303] [cursor=pointer]:
+              - /url: https://www.instagram.com/kaustofficial
+            - link "LinkedIn" [ref=e306] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/kaust
+            - link "𝕏, formerly Twitter" [ref=e309] [cursor=pointer]:
+              - /url: https://twitter.com/kaust_news
+            - link "Vimeo" [ref=e312] [cursor=pointer]:
+              - /url: https://vimeo.com/kaust
+            - link "YouTube" [ref=e315] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/KAUSTvideo
+    - generic [ref=e322]:
+      - generic [ref=e323]: ©2026 KAUST. All rights reserved.
+      - generic [ref=e329]:
+        - link "Privacy Policy" [ref=e330] [cursor=pointer]:
+          - /url: https://www.kaust.edu.sa/en/privacy-notice
+        - link "Corporate Information" [ref=e331] [cursor=pointer]:
+          - /url: https://www.kaust.edu.sa/en/about
+  - complementary:
+    - button "Open chat" [ref=e334] [cursor=pointer]
