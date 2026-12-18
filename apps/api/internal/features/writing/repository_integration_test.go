@@ -51,8 +51,22 @@ func TestWritingRepositoryPreparationPostgres(t *testing.T) {
 	repo := NewGORMRepository(tx)
 	ctx := context.Background()
 	sample := &WritingSample{ID: uuid.New(), UserID: owner, Title: "Base Recommendation Letter #2", DocumentType: TypeEmail, Content: "Sensitive full text", Origin: OriginAgent, Status: StatusSuggested, SourceProfileSnapshotID: &snapshot, CreatedAt: time.Now(), UpdatedAt: time.Now()}
-	if err := repo.CreateSample(ctx, sample, nil, nil); err != nil {
+	if err := repo.CreateSample(ctx, sample, buildTags(owner, []string{"original"}), nil); err != nil {
 		t.Fatal(err)
+	}
+	sample, err = repo.GetSample(ctx, sample.ID)
+	if err != nil || len(sample.Tags) != 1 {
+		t.Fatal("load tagged sample", err)
+	}
+	sample.Description = new(string)
+	*sample.Description = "Edited"
+	tags := buildTags(owner, []string{"revised"})
+	if err := repo.UpdateSample(ctx, sample, &tags); err != nil {
+		t.Fatal(err)
+	}
+	sample, err = repo.GetSample(ctx, sample.ID)
+	if err != nil || sample.Description == nil || *sample.Description != "Edited" || len(sample.Tags) != 1 || sample.Tags[0].Name != "revised" {
+		t.Fatal("tagged edit did not persist", err)
 	}
 	metadata, err := repo.ListSampleMetadata(ctx, owner, SampleMetadataQuery{Title: "base recommendation letter #2", Limit: 10})
 	if err != nil || len(metadata) != 1 || metadata[0].ID != sample.ID {

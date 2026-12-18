@@ -84,7 +84,8 @@ func (r *GORMRepository) CountSamples(ctx context.Context, userID uuid.UUID, fil
 
 func (r *GORMRepository) UpdateSample(ctx context.Context, sample *WritingSample, tags *[]WritingTag) error {
 	return r.db.WithContext(ctx).Transaction(func(tx *gorm.DB) error {
-		if err := tx.Save(sample).Error; err != nil {
+		// Only replaceSampleTags writes links, including their required created_at.
+		if err := tx.Omit("Tags").Save(sample).Error; err != nil {
 			return err
 		}
 		if tags == nil {

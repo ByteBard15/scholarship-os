@@ -21,7 +21,7 @@ export function WritingEditDialog({
   const [description, setDescription] = useState(sample.description ?? "");
   const [content, setContent] = useState(sample.content);
   const [tags, setTags] = useState(
-    sample.tags.map((tag) => tag.name).join(", "),
+    (sample.tags ?? []).map((tag) => tag.name).join(", "),
   );
   const save = useMutation({
     mutationFn: () =>

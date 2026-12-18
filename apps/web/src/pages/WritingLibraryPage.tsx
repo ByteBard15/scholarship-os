@@ -208,11 +208,11 @@ export function WritingLibraryPage() {
       )}
       <div className="mt-4 grid gap-4">
         {(samples.data?.data ?? []).map((sample) => (
-          <article className="rounded-lg border bg-white p-5" key={sample.id}>
+          <article className="relative rounded-lg border bg-white p-5 hover:border-indigo-400" key={sample.id}>
             <div className="flex flex-wrap items-start justify-between gap-3">
               <div>
                 <h3 className="font-medium">
-                  <Link className="text-indigo-700 hover:underline" to={`/writing/${sample.id}`} state={{ librarySearch: params.toString() }}>
+                  <Link className="text-indigo-700 hover:underline after:absolute after:inset-0" to={`/writing/${sample.id}`} state={{ librarySearch: params.toString() }}>
                     {sample.title}
                   </Link>
                 </h3>
@@ -221,7 +221,7 @@ export function WritingLibraryPage() {
                   {sample.status}
                 </p>
               </div>
-              <div className="flex items-center gap-4">
+              <div className="relative z-10 flex items-center gap-4">
                 <button
                   type="button"
                   className="text-sm font-medium text-indigo-700"
@@ -255,9 +255,9 @@ export function WritingLibraryPage() {
                 </span>
               ))}
             </div>
-            <Link className="mt-4 inline-block text-sm font-medium text-indigo-700 hover:underline" to={`/writing/${sample.id}`} state={{ librarySearch: params.toString() }}>
+            <span aria-hidden="true" className="mt-4 inline-block text-sm font-medium text-indigo-700">
               Read full writing →
-            </Link>
+            </span>
             {sample.sourceSampleIds?.length ? (
               <p className="mt-3 text-xs text-slate-500">
                 Derived from {sample.sourceSampleIds.length} source sample(s)
